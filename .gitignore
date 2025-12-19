@@ -1,0 +1,4 @@
+results_fft/
+*.log
+*.txt
+*.h5ad
